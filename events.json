@@ -1,0 +1,42 @@
+[
+    {
+        "event_id": "E-101",
+        "event_name": "International AI Research Conference",
+        "category": "Conference",
+        "date": "2026-06-20",
+        "venue_id": "V-01",
+        "registration_fee": 120.00,
+        "capacity": 500,
+        "participant_ids": ["P-101", "P-103"]
+    },
+    {
+        "event_id": "E-102",
+        "event_name": "Advanced Python OOP Workshop",
+        "category": "Workshop",
+        "date": "2026-06-25",
+        "venue_id": "V-01",
+        "registration_fee": 45.00,
+        "capacity": 500,
+        "participant_ids": ["P-101", "P-102"]
+    },
+    {
+        "event_id": "E-103",
+        "event_name": "Tech Futures Seminar",
+        "category": "Seminar",
+        "date": "2026-07-02",
+        "venue_id": "V-02",
+        "registration_fee": 0.00,
+        "capacity": 250,
+        "participant_ids": ["P-102", "P-103"]
+    },
+    {
+        "event_id": "E-104",
+        "event_name": "National Collegiate Games",
+        "category": "Sports",
+        "date": "2026-08-15",
+        "venue_id": "V-04",
+        "registration_fee": 15.00,
+        "capacity": 2000,
+        "participant_ids": ["P-101"]
+    }
+]

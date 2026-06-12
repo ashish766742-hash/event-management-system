@@ -1,0 +1,44 @@
+{
+    "E-101": {
+        "schedule_id": "SCH-E-101",
+        "event_id": "E-101",
+        "event_sessions": [
+            {
+                "time": "09:00 AM - 10:00 AM",
+                "title": "Welcome and Opening Keynote",
+                "speaker": "Prof. Alan Turing"
+            },
+            {
+                "time": "10:30 AM - 12:00 PM",
+                "title": "Panel on Natural Language Architectures",
+                "speaker": "Ada Lovelace"
+            },
+            {
+                "time": "02:00 PM - 03:30 PM",
+                "title": "The Future of Deep Neural Networks",
+                "speaker": "Dr. Grace Hopper"
+            }
+        ]
+    },
+    "E-102": {
+        "schedule_id": "SCH-E-102",
+        "event_id": "E-102",
+        "event_sessions": [
+            {
+                "time": "01:00 PM - 02:30 PM",
+                "title": "Deep Dive in Metaprogramming and Decorators",
+                "speaker": "Guido van Rossum"
+            }
+        ]
+    },
+    "E-103": {
+        "schedule_id": "SCH-E-103",
+        "event_id": "E-103",
+        "event_sessions": []
+    },
+    "E-104": {
+        "schedule_id": "SCH-E-104",
+        "event_id": "E-104",
+        "event_sessions": []
+    }
+}

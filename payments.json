@@ -1,0 +1,51 @@
+{
+    "REG-0001": {
+        "payment_id": "PAY-0001",
+        "registration_id": "REG-0001",
+        "amount": 120.00,
+        "payment_status": "Processed",
+        "payment_date": "2026-06-01 10:15:22"
+    },
+    "REG-0002": {
+        "payment_id": "PAY-0002",
+        "registration_id": "REG-0002",
+        "amount": 45.00,
+        "payment_status": "Processed",
+        "payment_date": "2026-06-02 14:05:40"
+    },
+    "REG-0003": {
+        "payment_id": "PAY-0003",
+        "registration_id": "REG-0003",
+        "amount": 45.00,
+        "payment_status": "Pending",
+        "payment_date": "2026-06-03 09:30:00"
+    },
+    "REG-0004": {
+        "payment_id": "PAY-0004",
+        "registration_id": "REG-0004",
+        "amount": 0.00,
+        "payment_status": "Processed",
+        "payment_date": "2026-06-04 11:15:00"
+    },
+    "REG-0005": {
+        "payment_id": "PAY-0005",
+        "registration_id": "REG-0005",
+        "amount": 120.00,
+        "payment_status": "Processed",
+        "payment_date": "2026-06-05 16:45:11"
+    },
+    "REG-0006": {
+        "payment_id": "PAY-0006",
+        "registration_id": "REG-0006",
+        "amount": 0.00,
+        "payment_status": "Processed",
+        "payment_date": "2026-06-06 13:00:00"
+    },
+    "REG-0007": {
+        "payment_id": "PAY-0007",
+        "registration_id": "REG-0007",
+        "amount": 15.00,
+        "payment_status": "Pending",
+        "payment_date": "2026-06-07 10:00:00"
+    }
+}

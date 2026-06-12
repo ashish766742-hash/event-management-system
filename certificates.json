@@ -1,0 +1,14 @@
+{
+    "REG-0001": {
+        "certificate_id": "CERT-REG-0001",
+        "participant_name": "Ada Lovelace",
+        "event_name": "International AI Research Conference",
+        "issue_date": "2026-06-20"
+    },
+    "REG-0002": {
+        "certificate_id": "CERT-REG-0002",
+        "participant_name": "Ada Lovelace",
+        "event_name": "Advanced Python OOP Workshop",
+        "issue_date": "2026-06-25"
+    }
+}

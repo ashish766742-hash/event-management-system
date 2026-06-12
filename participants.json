@@ -1,0 +1,26 @@
+[
+    {
+        "person_id": "P-101",
+        "name": "Ada Lovelace",
+        "email": "ada@analyticalengine.org",
+        "mobile_number": "+44123456789",
+        "participant_id": "P-101",
+        "registered_events": ["E-101", "E-102", "E-104"]
+    },
+    {
+        "person_id": "P-102",
+        "name": "Guido van Rossum",
+        "email": "guido@python.org",
+        "mobile_number": "+31201234567",
+        "participant_id": "P-102",
+        "registered_events": ["E-102", "E-103"]
+    },
+    {
+        "person_id": "P-103",
+        "name": "Dennis Ritchie",
+        "email": "ritchie@bell-labs.com",
+        "mobile_number": "+19081234567",
+        "participant_id": "P-103",
+        "registered_events": ["E-101", "E-103"]
+    }
+]

@@ -1,0 +1,18 @@
+[
+    {
+        "person_id": "O-01",
+        "name": "Prof. Alan Turing",
+        "email": "alan.turing@aiuniversity.edu",
+        "mobile_number": "+12345678901",
+        "organizer_id": "O-01",
+        "assigned_events": ["E-101", "E-103"]
+    },
+    {
+        "person_id": "O-02",
+        "name": "Dr. Grace Hopper",
+        "email": "grace.hopper@techscholars.org",
+        "mobile_number": "+19876543210",
+        "organizer_id": "O-02",
+        "assigned_events": ["E-102"]
+    }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "Python Event Management System",
+  "description": "Interactive Python OOP-based Event Management System with real-time text-based console simulator, code workspace explorer, database viewer, and exportable CSV reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

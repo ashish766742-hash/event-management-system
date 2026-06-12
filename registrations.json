@@ -1,0 +1,44 @@
+{
+    "REG-0001": {
+        "registration_id": "REG-0001",
+        "participant_id": "P-101",
+        "event_id": "E-101",
+        "registration_date": "2026-06-01"
+    },
+    "REG-0002": {
+        "registration_id": "REG-0002",
+        "participant_id": "P-101",
+        "event_id": "E-102",
+        "registration_date": "2026-06-02"
+    },
+    "REG-0003": {
+        "registration_id": "REG-0003",
+        "participant_id": "P-102",
+        "event_id": "E-102",
+        "registration_date": "2026-06-03"
+    },
+    "REG-0004": {
+        "registration_id": "REG-0004",
+        "participant_id": "P-102",
+        "event_id": "E-103",
+        "registration_date": "2026-06-04"
+    },
+    "REG-0005": {
+        "registration_id": "REG-0005",
+        "participant_id": "P-103",
+        "event_id": "E-101",
+        "registration_date": "2026-06-05"
+    },
+    "REG-0006": {
+        "registration_id": "REG-0006",
+        "participant_id": "P-103",
+        "event_id": "E-103",
+        "registration_date": "2026-06-06"
+    },
+    "REG-0007": {
+        "registration_id": "REG-0007",
+        "participant_id": "P-101",
+        "event_id": "E-104",
+        "registration_date": "2026-06-07"
+    }
+}

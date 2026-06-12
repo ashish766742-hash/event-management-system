@@ -1,0 +1,44 @@
+{
+    "V-01": {
+        "venue_id": "V-01",
+        "venue_name": "Silicon Valley Auditorium",
+        "capacity": 500,
+        "availability_status": "Available",
+        "bookings": {
+            "2026-06-20": "E-101",
+            "2026-06-25": "E-102"
+        }
+    },
+    "V-02": {
+        "venue_id": "V-02",
+        "venue_name": "Grand Ballroom",
+        "capacity": 250,
+        "availability_status": "Available",
+        "bookings": {
+            "2026-07-02": "E-103"
+        }
+    },
+    "V-03": {
+        "venue_id": "V-03",
+        "venue_name": "Tech Conference Room B",
+        "capacity": 50,
+        "availability_status": "Available",
+        "bookings": {}
+    },
+    "V-04": {
+        "venue_id": "V-04",
+        "venue_name": "City Sports Stadium",
+        "capacity": 2000,
+        "availability_status": "Available",
+        "bookings": {
+            "2026-08-15": "E-104"
+        }
+    },
+    "V-05": {
+        "venue_id": "V-05",
+        "venue_name": "Exhibition Plaza",
+        "capacity": 1000,
+        "availability_status": "Available",
+        "bookings": {}
+    }
+}
